@@ -13,10 +13,10 @@ public class Main {
         // portfolioTwo.PortfolioTwo.main(args);
 
         // Portfolio Task Three - Sorting.
-        portfolioThree.PortfolioThree.main(args);
+        //portfolioThree.PortfolioThree.main(args);
 
-        // Portfolio Task Four - Backtracking.
-        // portfolioFour.PortfolioFour.main(args);
+        // Portfolio Task Four - Backtracking and Floyd cycle detection.
+        portfolioFour.PortfolioFour.main(args);
 
         // Portfolio Task Five - Encryption.
         // portfolioFive.PortfolioFive.main(args);

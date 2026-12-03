@@ -18,7 +18,7 @@ det ønskede kald. `Main` indeholder kun kald, mens data og løsninger ligger i 
 - `portfolioOne`: Dijkstra og A* med lokale byer.
 - `portfolioTwo`: målinger af lister, søgning og sæt.
 - `portfolioThree`: bubble sort, merge sort og quick sort på heltalsarrays.
-- `portfolioFour`: backtracking i en labyrint.
+- `portfolioFour`: backtracking i en labyrint og Floyds cyklusdetektion.
 - `portfolioFive`: tom startklasse, der afventer Signes opgavetekst.
 
 Kørselsmappen er vigtig: nogle af lærerens eksempler læser `data/Students.txt`
@@ -35,6 +35,20 @@ mvn compile exec:java
 ```
 
 Kør de eksisterende JUnit-tests med `mvn test` fra samme mappe.
+
+## Kør portfolio 4
+
+Kør fra repositoryets rod med JDK 17 og Maven.
+
+```powershell
+cd backend
+mvn compile
+java -cp target/classes portfolioFour.PortfolioFour
+```
+
+Konsollen viser stien gennem labyrinten, markørernes trin med og uden en ring,
+kanttilfældene og en sammenligning af Floyd og `HashSet` på en million rum.
+Se [skærmbilledet af markørernes trin](../frontend/public/images/portfolio/floyd-cycle-console.png).
 
 ## Tilføj en opgave
 

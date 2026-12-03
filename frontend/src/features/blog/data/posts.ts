@@ -32,8 +32,8 @@ export const posts: BlogPost[] = [
 	},
 	{
 		slug: 'backtracking',
-		title: 'Backtracking',
-		description: 'En vej gennem labyrinten, hvor blindgyderne skal prøves og fjernes igen.',
+		title: 'Backtracking og cyklusdetektion',
+		description: 'En vej gennem labyrinten og en autopilot, der kører i ring.',
 		content: backtrackingNotes,
 	},
 	{
